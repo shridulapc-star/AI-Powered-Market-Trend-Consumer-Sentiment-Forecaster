@@ -67,3 +67,8 @@ Thumbs.db
 node_modules/
 dashboards/frontend/build/
 .pinecone/
+
+report.txt
+venv/
+__pycache__/
+*.log
